@@ -1,4 +1,4 @@
-// Online C compiler to run C program online
+
 #include <stdio.h>
 
 int main() {
@@ -10,4 +10,5 @@ int mass,radius,mintia;
   mintia = mass*radius;
   printf("moment of inertia of ring : %d",mintia);
     return 0;
+
 }
